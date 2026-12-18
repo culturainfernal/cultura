@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --ci-bg: #0a0a0a;
+    --ci-surface: #121212;
+    --ci-surface-elevated: #171614;
+    --ci-yellow: #f5c800;
+    --ci-gold: #a89028;
+    --ci-text: #ffffff;
+    --ci-muted: #d1d1d1;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: 'Bahiana', 'Montserrat', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.font-body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Subtle dark leather / analog grain texture over #0A0A0A canvas */
+.ci-leather-canvas {
+  background-color: #0a0a0a;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(168, 144, 40, 0.07) 0%, transparent 65%),
+    radial-gradient(circle at 20% 80%, rgba(245, 200, 0, 0.03) 0%, transparent 50%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+.ci-hairline {
+  border-color: rgba(168, 144, 40, 0.36);
+}
+
+.text-balance {
+  text-wrap: balance;
+}

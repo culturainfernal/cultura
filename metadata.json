@@ -1,0 +1,6 @@
+{
+  "name": "Cultura Infernal",
+  "description": "Agenda cultural curada de música, teatro y cine independiente. Descubrí recitales, obras y ciclos seleccionados por Cultura Infernal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
